@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <h2 id="bookTitle">Book Title</h2>
+        <p id="bookDescription"></p>
+
+        <a href="index.html">_ Back to Library</a>
+    </div>
+
+    <script>
+    const books = {
+        "ngm-jss1": {
+            title: "New General Mathematics JSS1",
+            description: "A core mathematics textbook for junior secondary school 1."
+        },
+        "ee-jss1.": {
+            title: "Effective English JSS1",
+            description: "Covers grammar, comprehension, and composition for JSS1"
+        },
+    };
+
+    const params = new
+    URLSearchParams(window.location.search);
+    const id = params.get("id");
+
+    if (books[id]) {
+       document.getElementById("bookTitle").innerText = books[id].title;
+       document.getElementById("bookDescription").innerText = books[id].description; 
+    }
+    </script>
+
+    
+</body>
+</html>

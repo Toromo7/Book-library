@@ -1,0 +1,84 @@
+body{
+    font-family: "segoe UI", Ariel, sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #f9fbe7);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.app-card {
+    background: #ffffff;
+    width: 90%;
+    max-width: 420px;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+h2{
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.subtitle{
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+label{
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #333;
+}
+
+select{
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    background: #fafafa;
+}
+
+select:focus{
+    outline: none;
+    border-color: #4caf50;
+    background: #fff;
+}
+
+#books{
+    margin-top: 20px;
+    background: #f4f8f5;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#books h3{
+    margin-top: 0;
+    color: #2e7d32;
+}
+
+#books ul{
+    padding-left: 18px;
+}
+
+#books li{
+    margin-bottom: 6px;
+}
+
+a{
+    color: #2e7d32;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover{
+    text-decoration: underline;
+}
